@@ -1,0 +1,150 @@
+ body {
+     margin: 0px;
+     padding: 0px;
+      box-sizing: border-box; 
+      overflow-x: hidden;
+ }
+
+ .img {
+     background-image: url('2117697-3840x2160-desktop-4k-dark-wallpaper.jpg');
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+     width: 210.5vh;
+     height: 90vh;
+
+ }
+
+ .SALIENT {
+     color: white;
+     margin-left: 160px;
+     margin-top: -102px;
+
+
+ }
+
+ .nave {
+     list-style: none;
+     display: flex;
+     color: white;
+     gap: 30px;
+     font-family: sans-serif;
+     justify-content: center;
+     padding-top: 40px;
+     font-weight: 600;
+     margin: 0;
+ }
+
+ .fa-chevron-down {
+     position: relative;
+     right: 24px;
+     font-size: 12px;
+     top: 4px;
+ }
+
+ .fa-chevron-down:hover {
+     cursor: pointer;
+     color: blue;
+     transition-duration: 0.5s;
+ }
+
+ .setnav:hover {
+     cursor: pointer;
+     color: blue;
+     transition-duration: 0.5s;
+     transition: all;
+ }
+
+ .line {
+     position: relative;
+     top: -26px;
+ }
+
+ .fa-magnifying-glass {
+     position: relative;
+     top: 3px;
+ }
+
+ .fa-magnifying-glass:hover {
+     cursor: pointer;
+     color: blue;
+     transition-duration: 0.5s;
+ }
+
+ .thisis {
+     color: white;
+     font-family: sans-serif;
+     font-size: 80px;
+     text-align: center;
+     word-spacing: 20px;
+     margin-top: 99px;
+ }
+
+ .stop {
+     color: white;
+     font-family: sans-serif;
+     text-align: center;
+     margin-top: -40px;
+     font-weight: 700;
+ }
+
+ .view {
+     text-align: center;
+     color: white;
+     font-family: sans-serif;
+     background-color: rgb(42, 42, 42);
+     width: 150px;
+     padding: 15px;
+     border: 1px solid;
+ }
+
+ .view:hover {
+     cursor: pointer;
+     background-color: white;
+     color: rgb(42, 42, 42);
+     border: 1px solid blue;
+     transition-duration: 0.5s;
+ }
+
+ .setview {
+     display: flex;
+     justify-content: center;
+     margin-right: 0px;
+ }
+
+ .learn {
+     text-align: center;
+     color: white;
+     font-family: sans-serif;
+     background-color: red;
+     width: 150px;
+     padding: 15px;
+     border: 1px solid;
+     margin-left: 20px;
+ }
+
+ .learn:hover {
+     cursor: pointer;
+     background-color: white;
+     color: rgb(42, 42, 42);
+     border: 1px solid blue;
+     transition-duration: 0.5s;
+ }
+
+ .fa-flask {
+     margin-top: 30px;
+     margin-left: 30px;
+     font-size: 50px;
+     color: rgb(112, 112, 243);
+ }
+
+ .design {
+     padding-left: 22px;
+     margin-top: 20px;
+ }
+
+ .setdseign {
+     display: flex;
+     justify-content: center;
+     margin-top: 20px;
+ }
